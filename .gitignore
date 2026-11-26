@@ -29,3 +29,16 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+desktop.ini
+*.tmp
+*.bak
+*.exe
+*.iml
+build/
+.next/
+coverage/
+*.tsbuildinfo
+.npm/
+.pnpm-store/
+yarn-error.log
+*.tgz
